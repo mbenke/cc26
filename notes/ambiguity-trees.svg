@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="712.4" height="309.4" viewBox="0 0 712.4 309.4" role="img" aria-label="two derivation trees for 1 + 2 * 3 in the grammar E -&gt; E + E | E * E | num: on the left the root splits at +, with 2 * 3 as its right subtree; on the right the root splits at *, with 1 + 2 as its left subtree">
+
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #16181d; }
+      .box { fill: #272c34; stroke: #8b95a3; }
+      .nt, .leaf, .caption { fill: #e4e8ee; }
+      .edge { stroke: #8b95a3; }
+    }
+  </style>
+<rect class="bg" x="0" y="0" width="712.4" height="309.4" fill="#ffffff"/>
+<line class="edge" x1="59.8" y1="178.1" x2="59.8" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="174.2" y1="178.1" x2="174.2" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="288.6" y1="178.1" x2="288.6" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="231.4" y1="115.7" x2="174.2" y2="145.6" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="231.4" y1="115.7" x2="231.4" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="231.4" y1="115.7" x2="288.6" y2="145.6" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="145.6" y1="53.3" x2="59.8" y2="145.6" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="145.6" y1="53.3" x2="117.0" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="145.6" y1="53.3" x2="231.4" y2="83.2" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="423.8" y1="178.1" x2="423.8" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="538.2" y1="178.1" x2="538.2" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="481.0" y1="115.7" x2="423.8" y2="145.6" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="481.0" y1="115.7" x2="481.0" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="481.0" y1="115.7" x2="538.2" y2="145.6" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="652.6" y1="178.1" x2="652.6" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="566.8" y1="53.3" x2="481.0" y2="83.2" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="566.8" y1="53.3" x2="595.4" y2="208.0" stroke="#7d7d7d" stroke-width="2"/>
+<line class="edge" x1="566.8" y1="53.3" x2="652.6" y2="145.6" stroke="#7d7d7d" stroke-width="2"/>
+<rect class="box" x="40.3" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="59.8" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">1</text>
+<text class="nt" x="59.8" y="174.2" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<rect class="box" x="97.5" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="117.0" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">+</text>
+<rect class="box" x="154.7" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="174.2" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">2</text>
+<text class="nt" x="174.2" y="174.2" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<rect class="box" x="211.9" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="231.4" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">*</text>
+<rect class="box" x="269.1" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="288.6" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">3</text>
+<text class="nt" x="288.6" y="174.2" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<text class="nt" x="231.4" y="111.8" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<text class="nt" x="145.6" y="49.4" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<rect class="box" x="404.3" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="423.8" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">1</text>
+<text class="nt" x="423.8" y="174.2" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<rect class="box" x="461.5" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="481.0" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">+</text>
+<rect class="box" x="518.7" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="538.2" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">2</text>
+<text class="nt" x="538.2" y="174.2" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<text class="nt" x="481.0" y="111.8" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<rect class="box" x="575.9" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="595.4" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">*</text>
+<rect class="box" x="633.1" y="208.0" width="39.0" height="39.0" rx="19.5" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="1.5"/>
+<text class="leaf" x="652.6" y="236.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" fill="#1c1f24" xml:space="preserve">3</text>
+<text class="nt" x="652.6" y="174.2" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<text class="nt" x="566.8" y="49.4" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-style="italic" font-size="26.0" fill="#1c1f24">E</text>
+<text class="caption" x="174.2" y="288.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" font-weight="bold" fill="#1c1f24" xml:space="preserve">1 + (2 * 3)</text>
+<text class="caption" x="538.2" y="288.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="26.0" font-weight="bold" fill="#1c1f24" xml:space="preserve">(1 + 2) * 3</text>
+</svg>
