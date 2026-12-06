@@ -9,6 +9,8 @@
       .edge polygon { fill: #8b95a3; stroke: none; }
       .node rect { fill: #272c34; stroke: #8b95a3; }
       .node text { fill: #e4e8ee; }
+      .node text.alert { fill: #ff8a80; }
+      .label { fill: #e4e8ee; }
     }
   </style>
   <rect class="bg" x="0" y="0" width="1550" height="432" fill="#ffffff"/>
