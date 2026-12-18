@@ -242,4 +242,4 @@ Submit your work on moodle (as tar.gz) before presenting.
 
 Late penalty: 20% (up to 3p) per week started.
 
-Moodle cut-off date: Jan 6 (after this date, no submissions accepted)
+Moodle cut-off date: Jan 13 2027 (after this date, no submissions accepted)
